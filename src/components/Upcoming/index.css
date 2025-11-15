@@ -1,0 +1,37 @@
+.route-page-body {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  padding: 32px 20px;
+  min-height: 70vh;
+
+  background: linear-gradient(135deg, #16171a, #1d1f22, #23252b);
+  box-sizing: border-box;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+
+.movie-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 0;
+  margin-top: 20px;
+  list-style: none;
+}
+
+.movie-list li {
+  flex: 1 1 180px;
+  max-width: 220px;
+  transition: 0.2s ease-in-out;
+  border-radius: 8px;
+}
+
+.movie-list li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}

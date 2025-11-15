@@ -1,0 +1,23 @@
+.route-page-body {
+  width: 100vw;
+
+  padding: 32px 20px;
+  min-height: 70vh;
+  background: linear-gradient(135deg, #16171a, #1d1f22, #23252b);
+  box-sizing: border-box;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.movies-list-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 0;
+  margin-top: 20px;
+  list-style: none;
+}
